@@ -26,3 +26,4 @@
 1. In order to reproduce the flow, we need to know the protocol that you are using, terminal type, as well as the IP for a mock creation. But **you have to change the real IP address to a fake one**. In order to do that just open the generated JSON file and search for the original IP, replace it for 0.0.0.0.
 1. Send us the JSON file.
     
+[Here](https://www.youtube.com/watch?v=Sr1BOi50xqg&feature=youtu.be&t=2163) there is a video example to generate TCP dump with Wireshark.
