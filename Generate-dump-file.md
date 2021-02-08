@@ -13,7 +13,7 @@
  1. Then just press `TRACE`, connect to your mainframe, and interact with the emulator as normal. Make sure you run the same flow that is causing problems on the RTE-Plugin!
  1. Send us the `output.txt` file.
 
-### Generate a dump file for Vt420 and Tn5250 using Wireshark.
+### Generate a dump file for Vt420, Tn3270, and Tn5250 using Wireshark.
 
 #### Pre-requisites
  - Must have installed [Wireshark](https://www.wireshark.org/)
